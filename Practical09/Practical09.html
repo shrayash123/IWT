@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal - Chitkara University</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #222;
+        }
+
+        header {
+            background-color: #b71c1c;
+            color: white;
+            padding: 15px 25px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 10px 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+
+        .feedback {
+            background-color: #e8f5e9;
+            color: #1b5e20;
+            border-left: 4px solid #2e7d32;
+            padding: 10px 15px;
+            margin-bottom: 20px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 14px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #b71c1c;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #8e0000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara Student Portal</h1>
+        <p>Welcome, Shrayash Aryal | B.E. CSE (1st Sem)</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#query">Submit Query</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Clear Feedback Message -->
+        <div class="feedback">
+            <strong>Status:</strong> Your semester registration is active and attendance is above 75%.
+        </div>
+
+        <!-- Section 1: Dashboard -->
+        <section id="dashboard">
+            <h2>Academic Overview</h2>
+            <p><strong>Course:</strong> Bachelor of Engineering (CSE) - Batch 2026</p>
+            <p><strong>Current Subject:</strong> Introduction to Web Technologies (26CSE0106)</p>
+        </section>
+
+        <!-- Section 2: Attendance Summary -->
+        <section id="attendance">
+            <h2>Attendance Summary</h2>
+            <p>IWT Theory & Lab: <strong>84%</strong> (Eligible for End-Term Exams)</p>
+        </section>
+
+        <!-- Section 3: Student Support Form -->
+        <section id="query">
+            <h2>Raise a Support Ticket</h2>
+            <form action="#" method="POST">
+                <label for="category">Select Issue Category:</label>
+                <select id="category" name="category" required>
+                    <option value="">-- Choose Category --</option>
+                    <option value="attendance">Attendance Correction</option>
+                    <option value="timetable">Timetable / Lab Query</option>
+                </select>
+
+                <label for="msg">Describe Your Query:</label>
+                <input type="text" id="msg" name="msg" placeholder="Enter details here..." required>
+
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+
+    </div>
+
+</body>
+
+</html>
