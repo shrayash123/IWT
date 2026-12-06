@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 15 - Responsive News Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Relative unit (rem) base on root */
+        html {
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #222222;
+        }
+
+        /* Viewport units (vh, vw) for responsive banner header */
+        header {
+            background-color: #b71c1c;
+            color: #ffffff;
+            min-height: 18vh;
+            padding: 2rem 5vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav {
+            background-color: #222222;
+            padding: 0.8rem 5vw;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 1.2rem;
+            font-size: 0.95rem;
+        }
+
+        /* Mobile-First Default Layout (1 column for mobile phones) */
+        .news-grid {
+            width: 90vw;
+            margin: 1.5rem auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+        }
+
+        .news-card {
+            background: #ffffff;
+            padding: 1.2rem;
+            border-radius: 0.5rem;
+            border: 1px solid #dddddd;
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 22vh;
+            object-fit: cover;
+            border-radius: 0.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .news-card h2 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: #b71c1c;
+        }
+
+        .news-card p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* Tablet Breakpoint (min-width: 600px -> 2 columns) */
+        @media (min-width: 600px) {
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Desktop Breakpoint (min-width: 992px -> 3 columns) */
+        @media (min-width: 992px) {
+            .news-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>The Daily Campus Chronicle</h1>
+        <p>Latest Technology, Science & University News</p>
+    </header>
+
+    <nav>
+        <a href="#">Top Stories</a>
+        <a href="#">Technology</a>
+        <a href="#">Campus</a>
+        <a href="#">Sports</a>
+    </nav>
+
+    <main class="news-grid">
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500" alt="Newspaper and Coffee">
+            <h2>Annual Tech Fest 2026 Announced</h2>
+            <p>Students across all engineering branches prepare for 24-hour coding hackathons and robotics showcases.
+            </p>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" alt="Circuit Board">
+            <h2>New AI & Cloud Computing Lab Inaugurated</h2>
+            <p>The CSE department opens a dedicated computing facility equipped with modern workstations for student
+                research.</p>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Running Track">
+            <h2>Inter-University Sports Meet Begins</h2>
+            <p>Over 40 colleges compete this week in athletics, cricket, football, and badminton championships.</p>
+        </article>
+    </main>
+
+</body>
+
+</html>
