@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 12 - CSS Selectors, Specificity & Inheritance</title>
+    <style>
+        /* 1. Inheritance: font-family and color set on body are inherited by child elements */
+        body {
+            font-family: Arial, sans-serif;
+            color: #333333;
+            margin: 20px;
+        }
+
+        /* 2. Element Selector (Lowest Specificity: 0,0,1) */
+        p {
+            color: blue;
+        }
+
+        /* 3. Class Selector (Medium Specificity: 0,1,0) - overrides element selector */
+        .bio {
+            color: green;
+        }
+
+        /* 4. ID Selector (Highest Specificity: 1,0,0) - overrides both class and element */
+        #special-note {
+            color: darkred;
+            font-weight: bold;
+        }
+
+        /* 5. Attribute Selector */
+        a[target="_blank"] {
+            color: purple;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* 6. Combined Selectors (Descendant & Grouping) */
+        .profile-card h2 {
+            background-color: #f0f0f0;
+            padding: 8px;
+        }
+
+        h1,
+        h3 {
+            color: #b71c1c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="profile-card">
+        <h2>Shrayash Aryal</h2>
+        <h3>B.E. Computer Science (1st Semester)</h3>
+
+        <!-- Demonstrates Inheritance (inherits Arial font from body) & Element Selector -->
+        <p>University: Chitkara University, Punjab</p>
+
+        <!-- Demonstrates Specificity: Class (.bio) overrides Element (p) -->
+        <p class="bio">Interests: Web Development, C/C++ Programming, and Hackathons.</p>
+
+        <!-- Demonstrates Specificity: ID (#special-note) overrides Class (.bio) & Element (p) -->
+        <p class="bio" id="special-note">Target: Maintain 75%+ attendance in all subjects.</p>
+
+        <!-- Demonstrates Attribute Selector -->
+        <p>Coding Profile: <a href="https://github.com" target="_blank">Visit GitHub</a></p>
+    </div>
+
+</body>
+
+</html>
