@@ -1,0 +1,15 @@
+< !DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Experiment 11 - CSS Types & Text Styling</title>< !-- 1. External CSS (loaded via <link> without needing a separate file) --><link rel="stylesheet" href="data:text/css,body{font-family:Arial,sans-serif;font-size:16px;background-color:%23f4f6f9;color:rgb(34,34,34);margin:20px;}%23main-title{color:darkred;text-align:center;text-transform:uppercase;letter-spacing:2px;font-size:2rem;}.intro-text{font-style:italic;line-height:1.6;text-decoration:underline;}">< !-- 2. Internal CSS --><style>.box {
+    background-color: rgba(183, 28, 28, 0.1);
+    padding: 15px;
+    width: 80%;
+    border-left: 4px solid #b71c1c;
+}
+
+.highlight {
+    font-weight: bold;
+    word-spacing: 4px;
+}
+
+</style></head><body><h1 id="main-title">Introduction to Web Technologies</h1><p class="intro-text">This paragraph is styled using External CSS (via the link tag) with italic font,
+line height,
+and underline. </p><div class="box"><p class="highlight">This box uses Internal CSS (via the style tag) with percentage width and RGBA color. </p>< !-- 3. Inline CSS --><p style="color: green; font-size: 18px; text-align: right;">This paragraph is styled using Inline CSS (via the style attribute). </p></div></body></html>
