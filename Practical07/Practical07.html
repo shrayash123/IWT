@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form (With HTML5 Validation)</h1>
+    <hr>
+
+    <form action="#" method="POST">
+
+        <!-- required, minlength, maxlength -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required minlength="3" maxlength="30"
+            placeholder="Enter your full name"><br><br>
+
+        <!-- type="email" + required -->
+        <label for="email">College Email:</label>
+        <input type="email" id="email" name="email" required placeholder="student@chitkara.edu.in"><br><br>
+
+        <!-- pattern + maxlength (10-digit Roll No / Phone) -->
+        <label for="roll">Roll Number (10 digits):</label>
+        <input type="text" id="roll" name="roll" required pattern="[0-9]{10}" maxlength="10"
+            title="Enter a 10-digit roll number"><br><br>
+
+        <!-- type="number" + min + max -->
+        <label for="age">Age (17 to 25):</label>
+        <input type="number" id="age" name="age" required min="17" max="25"><br><br>
+
+        <!-- password + minlength -->
+        <label for="pass">Password (min 6 chars):</label>
+        <input type="password" id="pass" name="pass" required minlength="6"><br><br>
+
+        <!-- radio with required -->
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
+
+        <!-- select dropdown with required -->
+        <label for="branch">Branch:</label>
+        <select id="branch" name="branch" required>
+            <option value="">--Select Branch--</option>
+            <option value="CSE">B.E. CSE</option>
+            <option value="ECE">B.E. ECE</option>
+        </select><br><br>
+
+        <!-- checkbox with required -->
+        <input type="checkbox" id="agree" required>
+        <label for="agree">I confirm all details are correct.</label><br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+
+</html>
