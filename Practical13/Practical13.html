@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 13 - CSS Box Model & Product Card</title>
+    <style>
+        /* Apply border-box globally so padding and border stay inside defined width/height */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 20px;
+        }
+
+        /* Product Card Container */
+        .product-card {
+            width: 300px;
+            height: 410px;
+            background-color: #ffffff;
+            border: 2px solid #cccccc;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            border: 1px solid #eeeeee;
+            border-radius: 5px;
+        }
+
+        .price {
+            color: #b71c1c;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .btn {
+            background-color: #b71c1c;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="product-card">
+        <img src="https://picsum.photos/270/180" alt="Arduino Starter Kit">
+        <h2>Arduino Uno Kit</h2>
+        <p>Complete microcontroller starter kit for 1st-year engineering projects.</p>
+        <div class="price">₹1,299</div>
+        <button class="btn">Buy Now</button>
+    </div>
+
+</body>
+
+</html>
